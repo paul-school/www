@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width,initial-scale=1"/>
+        <meta name="description" content="Welcome to Paul International School — Affiliated to CBSE"/>
+        <title>Welcome to Paul International School | Lakhimpur Kheri</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!-- ══ TOP BAR ══ -->
+        <div class="topBar">
+            <div class="container">
+                <div class="topBarInner">
+                    <div class="topBarLeft">
+                        <span>Near Jal Bhawan, Sitapur Road, Lakhimpur Kheri – 262701</span>
+                    </div>
+                    <div class="topBarRight">
+                        <a href="tel:8765285114">8765285114</a><a href="mailto:paulinternationalschool@gmail.com">paulinternationalschool@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ══ HEADER ══ -->
+        <header>
+            <div class="container">
+                <div class="nav">
+                    <a class="brand" href="index.html"> <img src="images/logo.png" alt="Paul International School"/> <div class="title">
+                            <strong>Paul International School</strong>
+                            <span>Lakhimpur Kheri, U.P.</span>
+                        </div> </a>
+                    <nav aria-label="Primary">
+                        <ul>
+                            <li>
+                                <a href="index.html" class="active">Home</a>
+                            </li>
+                            <li>
+                                <a href="about.html">About Us</a>
+                            </li>
+                            <li>
+                                <a href="our-staff.html">Our Staff</a>
+                            </li>
+                            <li>
+                                <a href="events.html">Events</a>
+                            </li>
+                            <li>
+                                <a href="gallery.html">Gallery</a>
+                            </li>
+                            <li>
+                                <a href="cbse-disclosure.html">CBSE</a>
+                            </li>
+                            <li>
+                                <a href="contact.html" class="navAdmission">Admissions</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <!-- ══ HERO ══ -->
+        <section class="hero heroInner">
+            <div class="heroBg"></div>
+            <div class="heroOverlay"></div>
+            <!-- Centered rectangle: left = hero text, right = notice board -->
+            <div class="container">
+                <!-- Left column: hero text -->
+                <div class="heroTextWrap">
+                    <div class="heroContent">
+                        <div class="heroBadge">
+                            <span></span> CBSE Affiliated · Est. 2002
+                        </div>
+                        <h1>More than a School,<br><em>A Family</em></h1>
+                        <p>Paul International School, Lakhimpur Kheri — a family-spirited institution committed to academic excellence, holistic development, and nurturing the leaders of tomorrow.</p>
+                        <div class="heroCtas">
+                            <a class="btnPrimary" href="about.html">Discover Our School →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right column: notice board -->
+                <div class="noticeBoard" id="noticeBoard">
+                    <div class="noticeBoardHeader">
+                        <span>📋 Notice Board</span>
+                        <a href="#" class="noticeViewAll">View All</a>
+                    </div>
+                    <div class="noticeBoardBody" id="noticeBoardBody">
+                        <div class="noticeLoading">Loading notices…</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ══ STATS BAR ══ -->
+        <div class="container statsBarFloat">
+            <div class="statsBar">
+                <div class="statItem">
+                    <div class="num">20<span>+</span>
+                    </div>
+                    <div class="lbl">Years of Excellence</div>
+                </div>
+                <div class="statItem">
+                    <div class="num">1500<span>+</span>
+                    </div>
+                    <div class="lbl">Students Enrolled</div>
+                </div>
+                <div class="statItem">
+                    <div class="num">60<span>+</span>
+                    </div>
+                    <div class="lbl">Qualified Faculty</div>
+                </div>
+                <div class="statItem">
+                    <div class="num">95<span>%</span>
+                    </div>
+                    <div class="lbl">Board Pass Rate</div>
+                </div>
+            </div>
+        </div>
+        <!-- ══ TOPPERS ══ -->
+        <section class="toppersSection" style="padding: 20px 0;">
+            <div class="container" style="max-width: 1200px; margin: 0 auto;">
+                <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:30px;">
+                    <div>
+                        <div class="sectionLabel">Academic Excellence</div>
+                        <h2 class="sectionTitle">Success Defined: Class of 2026</h2>
+                        <p class="sectionSub">Congratulations to our Class X & XII toppers who have made the school proud.</p>
+                    </div>
+                    <a href="toppers.html" style="font-size:14px;font-weight:600;color:var(--blue);">View All Toppers →</a>
+                </div>
+                <!-- REMOVED the class from the parent to fix the "pencil" stretching -->
+                <div id="dynamicToppers" class="toppersGrid">
+                    <!-- The script will populate this container -->
+                </div>
+            </div>
+        </section>
+        <!-- ══ EVENTS PREVIEW ══ -->
+        <section>
+            <div class="container">
+                <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:0;">
+                    <div>
+                        <div class="sectionLabel">What's Happening</div>
+                        <h2 class="sectionTitle">Upcoming Events</h2>
+                        <p class="sectionSub">Stay updated with the latest happenings at Paul International School.</p>
+                    </div>
+                    <a href="events.html" style="font-size:14px;font-weight:600;color:var(--blue);">All Events →</a>
+                </div>
+                <!-- The ID 'indexEventsGrid' has been added here to load events dynamically -->
+                <div class="eventsGrid" id="indexEventsGrid">
+                    <p style="color:var(--muted);padding:20px;">Loading events…</p>
+                </div>
+            </div>
+        </section>
+        <!-- ══ CTA BANNER ══ -->
+        <section>
+            <div class="container">
+                <div class="ctaBanner">
+                    <div>
+                        <h2>Begin Your Child's Journey With Us</h2>
+                        <p>Admissions open for Session 2026–27. Give your child the foundation they deserve.</p>
+                    </div>
+                    <div class="ctaBtns">
+                        <a class="btnWhite" href="contact.html">Apply for Admission</a>
+                        <a class="btnGhostWhite" href="about.html">Learn More About Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ══ FOOTER ══ -->
+        <footer>
+            <div class="container">
+                <div class="footerGrid">
+                    <div class="footerBrand">
+                        <img src="images/cbse.png" alt="CBSE Affiliated"/>
+                        <p>A CBSE-affiliated school established in 2002, committed to academic excellence and holistic development in Lakhimpur Kheri.</p>
+                        <div class="affBadge" style="margin-top: 14px; position: relative; bottom: 132px; left: 60px;">✅ CBSE Affiliated</div>
+                    </div>
+                    <div>
+                        <h5>Quick Links</h5>
+                        <ul>
+                            <li>
+                                <a href="about.html">About Us</a>
+                            </li>
+                            <li>
+                                <a href="our-staff.html">Our Staff</a>
+                            </li>
+                            <li>
+                                <a href="events.html">Events</a>
+                            </li>
+                            <li>
+                                <a href="gallery.html">Gallery</a>
+                            </li>
+                            <li>
+                                <a href="cbse-disclosure.html">CBSE Disclosure</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>Academics</h5>
+                        <ul>
+                            <li>Primary Section (I–V)</li>
+                            <li>Middle Section (VI–VIII)</li>
+                            <li>Secondary (IX–X)</li>
+                            <li>Senior Secondary (XI–XII)</li>
+                            <li>Science & Commerce Streams</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>Contact</h5>
+                        <ul>
+                            <li>Near Jal Bhawan, Sitapur Road</li>
+                            <li>Lakhimpur Kheri – 262701, U.P.</li>
+                            <li>
+                                <a href="tel:8765285114">📞 8765285114</a>
+                            </li>
+                            <li>
+                                <a href="mailto:info@paulinternationalschool.edu.in">✉ info@paulinternationalschool.edu.in</a>
+                            </li>
+                            <li>
+                                <a href="contact.html">View on Map →</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="footerDivider"/>
+                <div class="footerBottom">
+                    <p>© 2026 Paul International School, Lakhimpur Kheri. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+        <!-- ══ EVENTS PREVIEW SCRIPT ══ -->
+        <script>
+  // Prefixing variables to avoid conflicts with other scripts on the page
+  const EV_MONTH_NAMES = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const EV_TODAY = new Date();
+  EV_TODAY.setHours(0,0,0,0);
+
+  const EV_CAT_META = {
+    academic: { tag: 'cat-academic', label: 'Academic' },
+    cultural: { tag: 'cat-cultural', label: 'Cultural' },
+    sports:   { tag: 'cat-sports',   label: 'Sports'   },
+    general:  { tag: 'cat-general',  label: 'General'  },
+    holiday:  { tag: 'cat-holiday',  label: 'Holiday'  },
+  };
+
+  fetch('events.txt')
+    .then(r => {
+      if (!r.ok) throw new Error('Could not load events.txt');
+      return r.text();
+    })
+    .then(text => {
+      // 1. Parse and sort all events chronologically
+      const allEvents = text.trim().split('\n')
+        .filter(line => line.trim() && !line.startsWith('#'))
+        .map(line => {
+          const [dateStr, cat, title, desc] = line.split('|').map(s => s.trim());
+          return { date: new Date(dateStr), cat: cat.toLowerCase(), title, desc };
+        })
+        .sort((a, b) => a.date - b.date);
+
+      // 2. Separate into past and upcoming arrays
+      const past = allEvents.filter(e => e.date < EV_TODAY);
+      const upcoming = allEvents.filter(e => e.date >= EV_TODAY);
+
+      // 3. Get the 1st event (most recent past event)
+      const lastPast = past.length > 0 ? [past[past.length - 1]] : [];
+      
+      // 4. Get the 2nd and 3rd events (next two upcoming events)
+      const nextTwo = upcoming.slice(0, 2);
+
+      // 5. Combine and limit to exactly 3 events
+      const displayEvents = [...lastPast, ...nextTwo].slice(0, 3);
+
+      const grid = document.getElementById('indexEventsGrid');
+      
+      if (!displayEvents.length) {
+        grid.innerHTML = '<p style="color:var(--muted);padding:20px;">No events to display.</p>';
+        return;
+      }
+
+      // 6. Build the HTML cards
+      grid.innerHTML = displayEvents.map(ev => {
+        const meta = EV_CAT_META[ev.cat] || EV_CAT_META.general;
+        const day = ev.date.getDate().toString().padStart(2, '0');
+        const mon = EV_MONTH_NAMES[ev.date.getMonth()];
+        
+        // Add subtle visual cues if the event has already passed
+        const isPast = ev.date < EV_TODAY;
+        const pastStyle = isPast ? 'style="opacity: 0.8;"' : '';
+        const dateStyle = isPast ? 'style="background:#94a3b8;"' : '';
+        const titlePrefix = isPast ? '<span style="color:#dc2626;font-size:12px;font-weight:700;display:block;margin-bottom:4px;text-transform:uppercase;">Just Passed</span>' : '';
+
+        return `
+          <div class="eventCard" ${pastStyle}>
+            <div class="eventCardTop">
+              <div class="eventDate" ${dateStyle}>
+                <div class="day">${day}</div>
+                <div class="mon">${mon}</div>
+              </div>
+              <div class="eventInfo">
+                <span class="eventCat ${meta.tag}">${meta.label}</span>
+                <h4>${titlePrefix}${ev.title}</h4>
+              </div>
+            </div>
+            <div class="eventCardBody">
+              <p>${ev.desc}</p>
+              <a class="eventLink" href="events.html">Learn more →</a>
+            </div>
+          </div>`;
+      }).join('');
+    })
+    .catch(err => {
+      document.getElementById('indexEventsGrid').innerHTML =
+        `<p style="color:#dc2626;padding:20px;">⚠ ${err.message}</p>`;
+    });
+</script>
+        <!-- ══ Topper SCRIPT ══ -->
+        <script>
+document.addEventListener('DOMContentLoaded', () => {
+    const toppersContainer = document.getElementById('dynamicToppers');
+
+    fetch('toppers.txt')
+        .then(response => response.text())
+        .then(data => {
+            const lines = data.trim().split('\n').filter(l => l.trim() && !l.startsWith('#'));
+            const students = lines.map(line => {
+                const [year, name, grade, subject, marks, image] = line.split('|').map(s => s.trim());
+                return { 
+                    year: parseInt(year), 
+                    name: name, 
+                    grade: grade, 
+                    subject: subject, 
+                    marks: parseFloat(marks), 
+                    image: image 
+                };
+            });
+
+            // Get the most recent year
+            const latestYear = Math.max(...students.map(s => s.year));
+
+            // Filter by latest year and sort by marks globally first
+            const latestPool = students
+                .filter(s => s.year === latestYear)
+                .sort((a, b) => b.marks - a.marks);
+
+            // Separate by grade
+            const all12 = latestPool.filter(s => s.grade === '12');
+            const all10 = latestPool.filter(s => s.grade === '10');
+
+            // ══ FALLBACK LOGIC ══
+            let finalFour = [];
+
+            if (all12.length > 0 && all10.length > 0) {
+                // Scenario A: Both exist -> Take 2 and 2
+                finalFour = [...all12.slice(0, 2), ...all10.slice(0, 2)];
+            } else if (all12.length > 0) {
+                // Scenario B: Only Class 12 exists -> Take top 4 from 12
+                finalFour = all12.slice(0, 4);
+            } else if (all10.length > 0) {
+                // Scenario C: Only Class 10 exists -> Take top 4 from 10
+                finalFour = all10.slice(0, 4);
+            }
+
+            // Map to HTML
+            const html = finalFour.map(student => `
+                <div class="topperCard">
+                    <div class="topperAvatar">
+                        <img src="images/toppers/${student.image}" alt="${student.name}" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/f1f5f9/64748b?text=Student';">
+                    </div>
+                    <h4>${student.name}</h4>
+                    <div class="cls">Class ${student.grade} ${student.subject !== 'General' ? '· ' + student.subject : ''}</div>
+                    <div class="score">${student.marks}<span style="font-size:16px;color:var(--muted);">%</span></div>
+                    <div class="scoreLabel">2026</div>
+                </div>
+            `).join('');
+
+            toppersContainer.innerHTML = html || '<p>Results currently unavailable.</p>';
+        })
+        .catch(err => {
+            console.error('Error:', err);
+            toppersContainer.innerHTML = '<p>Results currently unavailable.</p>';
+        });
+});
+</script>
+        <!-- ══ NOTICE BOARD SCRIPT ══ -->
+        <script>
+    const NB_MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+    function nbFormatDate(str) {
+      const d = new Date(str);
+      return `${d.getDate()} ${NB_MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+    }
+
+    function nbBuildCard(fields, isPinned) {
+      if (isPinned) {
+        // Pinned format: ADMISSION_OPEN | Title | Description
+        const [, title, desc] = fields;
+        return `
+          <div class="noticeItem pinned">
+            <span class="pinnedBadge">Admissions Open</span>
+            <div class="noticeTitle">${title}</div>
+            <div class="noticeHoverDesc">${desc}</div>
+          </div>`;
+      }
+      
+      // Regular format: Date | Category | Title | Description
+      const [dateStr, cat, title, desc] = fields;
+      const catColors = {
+        academic:'background:#dbeafe;color:#1e40af',
+        cultural:'background:#fce7f3;color:#9d174d',
+        sports:'background:#dcfce7;color:#166534',
+        holiday:'background:#fef3c7;color:#92400e',
+        general:'background:#f1f5f9;color:#475569'
+      };
+      const style = catColors[cat.toLowerCase()] || catColors.general;
+      
+      return `
+        <div class="noticeItem">
+          <div class="noticeMeta">
+            <span class="noticeCatBadge" style="${style}">${cat}</span>
+            <span class="noticeDate">${nbFormatDate(dateStr)}</span>
+          </div>
+          <div class="noticeTitle">${title}</div>
+          <div class="noticeHoverDesc">${desc}</div>
+        </div>`;
+    }
+
+    fetch('notices.txt')
+      .then(r => { if (!r.ok) throw new Error('notices.txt not found'); return r.text(); })
+      .then(text => {
+        const lines = text.trim().split('\n').filter(l => l.trim() && !l.startsWith('#'));
+        
+        // Filter pinned notices (starting with ADMISSION_OPEN)
+        const pinned = lines.filter(l => l.startsWith('ADMISSION_OPEN'))
+                            .map(l => l.split('|').map(s=>s.trim()));
+                            
+        // Filter regular notices, sort by date, and take the top 6
+        const regular = lines.filter(l => !l.startsWith('ADMISSION_OPEN'))
+                             .map(l => l.split('|').map(s=>s.trim()))
+                             .sort((a,b) => new Date(b[0]) - new Date(a[0]))
+                             .slice(0, 6);
+                             
+        const body = document.getElementById('noticeBoardBody');
+        let html = '';
+        
+        pinned.forEach(f  => html += nbBuildCard(f, true));
+        regular.forEach(f => html += nbBuildCard(f, false));
+        
+        body.innerHTML = html || '<div class="noticeLoading">No notices at this time.</div>';
+      })
+      .catch(err => {
+        document.getElementById('noticeBoardBody').innerHTML =
+          `<div class="noticeLoading" style="color:#dc2626;">⚠ ${err.message}</div>`;
+      });
+  </script>
+    </body>
+</html>
