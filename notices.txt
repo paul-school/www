@@ -7,12 +7,20 @@ ADMISSION_OPEN|Admissions Open 2026–27|Enrol now for the new academic session.
 #\\2026-05-24|academic|9 to 12 - Classes Resume|Regular classes will officially resume for Classes 9 to 12 on 22nd June following the summer break.
 #\\2026-05-25|academic|PG to 8 - Classes Resume|Regular classes will officially resume for all students on 1st July following the summer break.
 #\\2026-06-24|holiday|Welcome Back to School|School reopens on Wednesday, July 1, 2026 following the summer break.
-2026-07-03|academic|Periodic Assessment I Schedule|Periodic Assessment I will be conducted from July 13 to July 20, 2026 across all grades.
-2026-07-25|general|PTM Notice|Parent-Teacher Meeting scheduled for 17th August 2026. All parents are requested to attend between 9:00 AM – 1:00 PM.
-2026-08-07|cultural|80th Independence Day Celebration|Celebration of India's 80th Independence Day on Saturday, August 15, 2026. Attendance is mandatory for staff and students.
-2026-08-28|holiday|Raksha Bandhan Holiday|School will remain closed on Friday, August 28, 2026 for Raksha Bandhan.
-2026-08-29|holiday|Janmashtami Holiday|School will remain closed on Friday, September 4, 2026 on the occasion of Janmashtami.
+#\\2026-07-03|academic|Periodic Assessment I Schedule|Periodic Assessment I will be conducted from July 13 to July 20, 2026 across all grades.
+#\\2026-07-25|general|PTM Notice|Parent-Teacher Meeting scheduled for 17th August 2026. All parents are requested to attend between 9:00 AM – 1:00 PM.
+#\\2026-08-07|cultural|80th Independence Day Celebration|Celebration of India's 80th Independence Day on Saturday, August 15, 2026. Attendance is mandatory for staff and students.
+#\\2026-08-28|holiday|Raksha Bandhan Holiday|School will remain closed on Friday, August 28, 2026 for Raksha Bandhan.
+#\\2026-08-29|holiday|Janmashtami Holiday|School will remain closed on Friday, September 4, 2026 on the occasion of Janmashtami.
 #\\2026-09-02|holiday|Mahatma Gandhi Jayanti|School will remain closed on Friday, October 02, 2026 on the occasion of Mahatma Gandhi Jayanti.
-2026-09-28|HALF YEARLY EXAMINATION -2026|All the students are hereby informed that the Half-Yearly Examination will be conducted from 28 September 2026 to 16 October 2026.
-2026-10-21|general|PTM Notice|Parent-Teacher Meeting scheduled for 23rd  October 2026. All parents are requested to attend between 8:00 AM – 10:00 PM.
+#\\2026-09-28|academic| Half Yearly Exam|All the students are hereby informed that the Half-Yearly Examination will be conducted from 28 September 2026 to 16 October 2026.
+#\\  needs to be fixed 2026-10-02|holiday| Gandhi Jayanti |School will remain closed on 9th October 2026 in observance of Gandhi Jayanti.
+2026-10-08|holiday|Dussehra & Autumn Break|School will observe Dussehra / Autumn holidays from October 20 to October 28, 2026.
+2026-10-09|general|PTM Notice|Parent-Teacher Meeting scheduled for 23rd October 2026. All parents are requested to attend between 8:00 AM – 11:00 AM.
+2026-10-31|holiday|Diwali & Festive Break|Diwali and festive break scheduled from November 8 to November 11, 2026.
+2026-11-05|general|Winter Uniform Advisory|Students are advised to transition to full winter school uniforms.
+2026-11-06|general|Children's Day Celebration|Special cultural activities and inter-class fun events will be organized on 14th November 2026 to mark Children's Day. Students are advised to come in casual or home attire.
+2026-11-12|holiday|Guru Nanak Dev Ji’s Gurpurab|School will remain closed on 24th November 2026 in honor of Guru Nanak Dev Ji’s Gurpurab (Prakash Purab).
+2026-11-28|academic|Periodic Assessment III|Periodic Assessment III will be conducted from 7th to 12th December 2026 across all grades.
+
 

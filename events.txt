@@ -17,7 +17,8 @@
 2026-11-11|holiday|Diwali Break Ends|Conclusion of Diwali festive holidays.
 2026-11-24|holiday|Guru Nanak Jayanti|School holiday on account of Guru Nanak Jayanti.
 2026-12-07|academic|Periodic Assessment II Starts|Commencement of Periodic Assessment II.
-2026-12-15|academic|Periodic Assessment II Ends|Conclusion of Periodic Assessment II.
+2026-12-13|academic|Periodic Assessment II Ends|Conclusion of Periodic Assessment II.
+2026-12-25|cultural|24th Founders Day|24th Founders Day event in school. From 3pm onwards. 
 2026-12-25|holiday|Christmas Day|School holiday on account of Christmas.
 2026-12-31|holiday|Winter Vacations Start|Beginning of winter break.
 2027-01-10|holiday|Winter Vacations End|Final day of winter break.
